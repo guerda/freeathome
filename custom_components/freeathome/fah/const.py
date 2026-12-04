@@ -155,6 +155,10 @@ FUNCTION_IDS_LIGHT_GROUP = [
         0x4002, # Dimming group
         ]
 
+FUNCTION_IDS_COVER_GROUP = [
+        0x4001, # Cover/blind group
+        ]
+
 FUNCTION_IDS_MOVEMENT_DETECTOR = [
         0x0011, # Movement detector sensor
         0x1090, # FID_MOVEMENT_DETECTOR_TYPE0
